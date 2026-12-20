@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Athul Krishan KP | Video Editor</title>
+  <meta name="description" content="Portfolio of Athul Krishan KP, Video Editor.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <a href="#home" class="logo">Athul<span>.</span></a>
+    <nav class="nav" id="nav">
+      <a href="#about">About Me</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menu-btn" aria-label="Menu">☰</button>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h3>Hello, I'm</h3>
+        <h1>ATHUL KRISHAN KP</h1>
+        <h2>Creative <span class="accent">Video</span> Editor</h2>
+        <div class="socials">
+          <a href="https://www.instagram.com/athulll.001/" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+          <a href="mailto:athulk885@gmail.com" aria-label="Email">@</a>
+        </div>
+        <a href="#contact" class="btn">Hire Me</a>
+      </div>
+      <div class="hero-photo">
+        <!-- EDIT: put your photo at assets/img/profile.jpg -->
+        <img src="assets/img/profile.jpg" alt="Athul Krishan KP"
+             onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-fallback',textContent:'AK'}))">
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <h2 class="title">Storytelling Is My Passion</h2>
+      <p class="about-text">
+        I'm a <strong>Video Editor</strong> with <strong>2 years of experience</strong> and a <strong>BA in Multimedia</strong>.
+        I also shoot with the camera myself, and I'm hardworking: I always finish my edits <strong>before the deadline</strong>.
+      </p>
+      <div class="stats">
+        <div><b>2+</b><span>Years Experience</span></div>
+        <div><b>00+</b><span>Projects</span></div>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section" id="work">
+      <h2 class="title">I Edit Incredible Videos</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="thumb"><span>01</span></div>
+          <h4>Instagram Reel</h4>
+          <h3>Reel 01</h3>
+          <p>Edited by Athul Krishan KP</p>
+          <a href="https://www.instagram.com/reel/DgZQWzCqnF1/" target="_blank" rel="noopener">Watch →</a>
+        </article>
+        <article class="card">
+          <div class="thumb"><span>02</span></div>
+          <h4>Instagram Reel</h4>
+          <h3>Reel 02</h3>
+          <p>Edited by Athul Krishan KP</p>
+          <a href="https://www.instagram.com/reel/DgaF7a8hnvO/" target="_blank" rel="noopener">Watch →</a>
+        </article>
+        <article class="card">
+          <div class="thumb"><span>03</span></div>
+          <h4>Instagram Reel</h4>
+          <h3>Reel 03</h3>
+          <p>Edited by Athul Krishan KP</p>
+          <a href="https://www.instagram.com/reel/Dgw92UFOA4M/" target="_blank" rel="noopener">Watch →</a>
+        </article>
+        <article class="card">
+          <div class="thumb"><span>04</span></div>
+          <h4>Instagram Reel</h4>
+          <h3>Reel 04</h3>
+          <p>Edited by Athul Krishan KP</p>
+          <a href="https://www.instagram.com/reel/DhKJgo-BU26/" target="_blank" rel="noopener">Watch →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <h2 class="title">My Work Experience</h2>
+      <div class="tabs">
+        <button class="tab active" data-tab="exp">Experience</button>
+        <button class="tab" data-tab="edu">Education</button>
+      </div>
+
+      <div class="panel active" id="exp">
+        <div class="item">
+          <h3>Video Editor &amp; Camera Operator</h3>
+          <h4>ONROAD BODY SHOP, Kochi</h4>
+          <span>2023 – 2025</span>
+          <p>Edited videos, handled the camera and delivered work before deadlines.</p>
+        </div>
+      </div>
+      <div class="panel" id="edu">
+        <div class="item">
+          <h3>BA Multimedia</h3>
+          <h4>College / University name</h4>
+          <span>Year – Year</span>
+          <p>Studied multimedia, video editing and visual storytelling.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <h2 class="title">What I Offer</h2>
+      <div class="two-col">
+        <div class="box">
+          <h3>Editing Skills</h3>
+          <ul class="chips">
+            <li>Video Editing</li><li>Color Grading</li><li>Motion Graphics</li>
+            <li>Camera Operation</li><li>Reels &amp; Shorts</li><li>On-time Delivery</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Tools</h3>
+          <ul class="chips">
+            <li>Premiere Pro</li><li>After Effects</li><li>DaVinci Resolve</li>
+            <li>Photoshop</li><li>CapCut</li><li>Audition</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section" id="testimonials">
+      <h2 class="title">What They Say About Me</h2>
+      <div class="grid">
+        <blockquote class="card">
+          <p>Add a real client or friend review here.</p>
+          <footer>Name, Role</footer>
+        </blockquote>
+        <blockquote class="card">
+          <p>Add another review here.</p>
+          <footer>Name, Role</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <h2 class="title">Contact Me</h2>
+      <p class="about-text">Tell me about your next video.</p>
+      <div class="two-col">
+        <div class="box">
+          <h3>Email</h3>
+          <p><a href="mailto:athulk885@gmail.com">athulk885@gmail.com</a></p>
+          <h3>Location</h3>
+          <p>Kochi, Kerala, India</p>
+        </div>
+        <div class="box">
+          <h3>Write Me &amp; We'll Talk</h3>
+          <p class="links">
+            <a href="https://www.instagram.com/athulll.001/" target="_blank" rel="noopener">Instagram</a>
+            <a href="mailto:athulk885@gmail.com">Email</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© 2026 Athul Krishan KP. All rights reserved.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
